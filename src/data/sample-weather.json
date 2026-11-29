@@ -1,0 +1,19 @@
+{
+  "_notice": "SAMPLE FALLBACK WEATHER DATA — Used only if Open-Meteo live API is offline or unavailable.",
+  "current": {
+    "tempC": 27.4,
+    "humidityPct": 76,
+    "rainfallMm": 2.4,
+    "windKmh": 11.5,
+    "condition": "Partly cloudy with humid morning breeze"
+  },
+  "daily": [
+    { "date": "Day 1", "tempMaxC": 29.5, "tempMinC": 19.2, "rainfallMm": 2.4, "humidityPct": 76 },
+    { "date": "Day 2", "tempMaxC": 30.1, "tempMinC": 19.8, "rainfallMm": 0.5, "humidityPct": 72 },
+    { "date": "Day 3", "tempMaxC": 31.0, "tempMinC": 20.4, "rainfallMm": 0.0, "humidityPct": 68 },
+    { "date": "Day 4", "tempMaxC": 30.4, "tempMinC": 20.1, "rainfallMm": 6.2, "humidityPct": 79 },
+    { "date": "Day 5", "tempMaxC": 28.8, "tempMinC": 19.5, "rainfallMm": 14.8, "humidityPct": 85 },
+    { "date": "Day 6", "tempMaxC": 29.2, "tempMinC": 18.9, "rainfallMm": 1.2, "humidityPct": 74 },
+    { "date": "Day 7", "tempMaxC": 30.0, "tempMinC": 19.4, "rainfallMm": 0.0, "humidityPct": 70 }
+  ]
+}

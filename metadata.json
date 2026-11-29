@@ -1,0 +1,6 @@
+{
+  "name": "AgriPredict AI",
+  "description": "AI-powered agricultural intelligence platform for Bangladeshi farmers: crop recommendations, preliminary disease assessment, weather risk alerts, market prices, and profitability estimation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

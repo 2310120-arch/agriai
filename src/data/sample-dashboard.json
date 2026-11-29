@@ -1,0 +1,95 @@
+{
+  "_notice": "SAMPLE DEMONSTRATION DATA — Not live telemetry. Used for interactive demonstration only.",
+  "kpis": {
+    "monitoredFarms": 1284,
+    "cropHealthPct": 88.4,
+    "weatherRiskLevel": "Moderate",
+    "activeAlerts": 14
+  },
+  "cropPerformance": [
+    { "crop": "Boro Rice", "cropBn": "বোরো ধান", "season": "Rabi", "district": "Bogura", "actualYieldIdx": 92, "targetIdx": 86, "healthScore": 91 },
+    { "crop": "Potato", "cropBn": "আলু", "season": "Rabi", "district": "Munshiganj", "actualYieldIdx": 88, "targetIdx": 84, "healthScore": 85 },
+    { "crop": "Mustard", "cropBn": "সরিষা", "season": "Rabi", "district": "Tangail", "actualYieldIdx": 84, "targetIdx": 78, "healthScore": 89 },
+    { "crop": "Maize", "cropBn": "ভুট্টা", "season": "Kharif-1", "district": "Dinajpur", "actualYieldIdx": 95, "targetIdx": 88, "healthScore": 93 },
+    { "crop": "Tossa Jute", "cropBn": "তোষা পাট", "season": "Kharif-1", "district": "Faridpur", "actualYieldIdx": 81, "targetIdx": 82, "healthScore": 82 },
+    { "crop": "T. Aman Rice", "cropBn": "রোপা আমন", "season": "Kharif-2", "district": "Cumilla", "actualYieldIdx": 87, "targetIdx": 85, "healthScore": 88 },
+    { "crop": "Onion", "cropBn": "পেঁয়াজ", "season": "Rabi", "district": "Pabna", "actualYieldIdx": 90, "targetIdx": 83, "healthScore": 87 },
+    { "crop": "Mungbean", "cropBn": "মুগ ডাল", "season": "Kharif-1", "district": "Patuakhali", "actualYieldIdx": 79, "targetIdx": 76, "healthScore": 84 }
+  ],
+  "seasonalTrends": [
+    { "month": "Jan", "season": "Rabi", "yieldForecast": 84, "soilMoisture": 64, "riskIndex": 24 },
+    { "month": "Feb", "season": "Rabi", "yieldForecast": 88, "soilMoisture": 60, "riskIndex": 28 },
+    { "month": "Mar", "season": "Rabi", "yieldForecast": 91, "soilMoisture": 58, "riskIndex": 34 },
+    { "month": "Apr", "season": "Kharif-1", "yieldForecast": 83, "soilMoisture": 66, "riskIndex": 48 },
+    { "month": "May", "season": "Kharif-1", "yieldForecast": 86, "soilMoisture": 74, "riskIndex": 52 },
+    { "month": "Jun", "season": "Kharif-1", "yieldForecast": 80, "soilMoisture": 84, "riskIndex": 64 },
+    { "month": "Jul", "season": "Kharif-2", "yieldForecast": 78, "soilMoisture": 90, "riskIndex": 68 },
+    { "month": "Aug", "season": "Kharif-2", "yieldForecast": 82, "soilMoisture": 86, "riskIndex": 58 },
+    { "month": "Sep", "season": "Kharif-2", "yieldForecast": 86, "soilMoisture": 80, "riskIndex": 44 },
+    { "month": "Oct", "season": "Kharif-2", "yieldForecast": 89, "soilMoisture": 72, "riskIndex": 30 },
+    { "month": "Nov", "season": "Rabi", "yieldForecast": 92, "soilMoisture": 68, "riskIndex": 22 },
+    { "month": "Dec", "season": "Rabi", "yieldForecast": 90, "soilMoisture": 65, "riskIndex": 20 }
+  ],
+  "districtAlerts": [
+    {
+      "id": "alert-1",
+      "district": "Bogura",
+      "season": "Rabi",
+      "severity": "watch",
+      "title": "Morning fog raising late blight watch on Potato plots",
+      "titleBn": "সকালের কুয়াশায় আলু ক্ষেতে নাবি ধসা রোগের সতর্কতা",
+      "crop": "Potato",
+      "updated": "Sample · Today"
+    },
+    {
+      "id": "alert-2",
+      "district": "Sunamganj",
+      "season": "Rabi",
+      "severity": "critical",
+      "title": "Early pre-monsoon runoff watch for low-lying Boro haor blocks",
+      "titleBn": "হাওর অঞ্চলের নিচু বোরো জমিতে আগাম ঢলের ঝুঁকি পর্যবেক্ষণ",
+      "crop": "Boro Rice",
+      "updated": "Sample · Today"
+    },
+    {
+      "id": "alert-3",
+      "district": "Dinajpur",
+      "season": "Kharif-1",
+      "severity": "optimal",
+      "title": "Favorable soil moisture window for Maize vegetative growth",
+      "titleBn": "ভুট্টার বৃদ্ধির জন্য উপযুক্ত মাটির আর্দ্রতা বিরাজমান",
+      "crop": "Maize",
+      "updated": "Sample · Today"
+    },
+    {
+      "id": "alert-4",
+      "district": "Cumilla",
+      "season": "Kharif-2",
+      "severity": "watch",
+      "title": "High humidity favoring sheath blight monitoring in T. Aman",
+      "titleBn": "উচ্চ আর্দ্রতায় রোপা আমনে খোলপোড়া রোগের নজরদারি প্রয়োজন",
+      "crop": "T. Aman Rice",
+      "updated": "Sample · Today"
+    },
+    {
+      "id": "alert-5",
+      "district": "Patuakhali",
+      "season": "Kharif-1",
+      "severity": "watch",
+      "title": "Coastal salinity & dry spell watch for Mungbean flowering",
+      "titleBn": "উপকূলীয় লবণাক্ততা ও মুগ ডালের ফুল পর্যায়ে খরা সতর্কতা",
+      "crop": "Mungbean",
+      "updated": "Sample · Today"
+    },
+    {
+      "id": "alert-6",
+      "district": "Pabna",
+      "season": "Rabi",
+      "severity": "optimal",
+      "title": "Dry daytime breeze supporting Winter Onion bulb curing",
+      "titleBn": "শুকনো আবহাওয়া শীতকালীন পেঁয়াজের কন্দ গঠনে সহায়ক",
+      "crop": "Onion",
+      "updated": "Sample · Today"
+    }
+  ]
+}
